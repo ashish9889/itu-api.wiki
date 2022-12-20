@@ -1,4 +1,4 @@
-###*  Below are the features supported by ITU.
+###  Below are the features supported by ITU.
 * A Student can register him/her self in the portal.
 * Student can search the tutor service based on several search criteria.
 1. Subject
